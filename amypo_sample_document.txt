@@ -1,0 +1,25 @@
+AMYPO Technologies - Student Handbook and FAQ (Sample)
+
+SECTION 1: ATTENDANCE POLICY
+Students must maintain a minimum of 75% attendance in every course to be eligible for the end-semester assessment. Attendance is recorded for each live session and each lab session. Students whose attendance falls between 65% and 74% may apply for condonation by submitting a valid medical certificate to the Program Coordinator within 7 days of the notice. Students below 65% attendance are not eligible for condonation and must repeat the course.
+
+SECTION 2: COURSE STRUCTURE
+The Full Stack Development program runs for 24 weeks and is divided into four modules. Module 1 covers Java fundamentals and object-oriented programming over 6 weeks. Module 2 covers databases and SQL over 5 weeks. Module 3 covers Spring Boot and REST API development over 7 weeks. Module 4 covers React and the final capstone project over 6 weeks. Each module ends with a graded assessment worth 100 marks.
+
+SECTION 3: ASSESSMENT AND GRADING
+Each module assessment is worth 100 marks. A student must score at least 50 marks in each module to pass. The final course grade is calculated as 70% from module assessments and 30% from the capstone project. A student who fails a module can reappear for one re-assessment, which must be taken within 30 days of the result. Grades are awarded as follows: 90 and above is Grade A+, 80 to 89 is Grade A, 70 to 79 is Grade B, 60 to 69 is Grade C, and 50 to 59 is Grade D.
+
+SECTION 4: CODING CHALLENGES
+Every week, students receive 3 coding challenges on the AMYPO practice portal. Completing at least 80% of the weekly challenges is mandatory for placement eligibility. Challenge scores are tracked on the student dashboard and reviewed by mentors every two weeks.
+
+SECTION 5: PLACEMENT ELIGIBILITY
+To be eligible for the placement program, a student must have at least 75% attendance, a minimum overall grade of C, completion of the capstone project, and at least 80% completion of weekly coding challenges. Eligible students attend resume workshops, aptitude training, and three mock interviews before company drives begin. Companies may set their own criteria, such as minimum CGPA or specific technology skills.
+
+SECTION 6: CERTIFICATES
+A course completion certificate is issued within 15 working days after the final results are published. Certificates are issued only to students who pass all four modules and the capstone project. Lost certificates can be reissued for a fee of Rs. 500 by writing to the support desk.
+
+SECTION 7: FEES AND REFUNDS
+The Full Stack Development program fee is Rs. 45,000, payable in two installments. The first installment of Rs. 25,000 is due at admission and the second installment of Rs. 20,000 is due before the start of Module 3. A full refund is available if a student withdraws within 7 days of admission. After 7 days, no refund is provided, but the fee can be transferred to the next batch once, with approval from the Program Coordinator.
+
+SECTION 8: SUPPORT AND CONTACT
+Students can raise doubts through the doubt-clearing portal, and mentors respond within 24 hours on working days. Live doubt-clearing sessions are held every Saturday from 10:00 AM to 12:00 PM. For administrative queries such as fees, certificates, and attendance, students can email the support desk.
